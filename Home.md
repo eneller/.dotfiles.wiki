@@ -1,4 +1,6 @@
 Welcome to the .dotfiles wiki!\
-Tutorials:
-* https://news.ycombinator.com/item?id=11070797
-* https://www.atlassian.com/git/tutorials/dotfiles
+This Repo is currently set up following a [tutorial](https://www.atlassian.com/git/tutorials/dotfiles) inspired by a [Hacker News post](https://news.ycombinator.com/item?id=11070797) .
+
+# Cloning onto a new Machine
+
+# Initial setup
