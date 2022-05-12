@@ -1,0 +1,1 @@
+nm-applet can be extended using plugins (openconnect etc)
