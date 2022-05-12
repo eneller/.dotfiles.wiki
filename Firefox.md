@@ -1,1 +1,0 @@
-[TST](https://github.com/piroor/treestyletab/wiki/Code-snippets-for-custom-style-rules#for-userchromecss)

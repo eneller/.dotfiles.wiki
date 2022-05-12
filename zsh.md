@@ -1,1 +1,0 @@
-The man page for the current command can be opened by pressing `Esc + h`
